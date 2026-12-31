@@ -1,0 +1,15 @@
+name: shadow_protocol
+description: Isometric 2.5D tactical stealth game for Android (landscape, touch only).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.1.0
+
+flutter:
+  uses-material-design: true
